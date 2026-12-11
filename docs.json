@@ -1,0 +1,75 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Trader Deals",
+  "description": "Plain-language pages on promo codes, coupon codes and referral links for trading tools, prop firms and trading platforms.",
+  "colors": {
+    "primary": "#1F4E79",
+    "light": "#4F86C6",
+    "dark": "#163A5A"
+  },
+  "seo": {
+    "indexing": "all"
+  },
+  "metadata": {
+    "timestamp": false
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Start here",
+        "pages": [
+          "index"
+        ]
+      },
+      {
+        "group": "Offers",
+        "pages": [
+          "offers/forexvps-net",
+          "offers/funded-trader-markets",
+          "offers/funded-trader-network",
+          "offers/funded-trading-plus",
+          "offers/funded7",
+          "offers/fundedcobra",
+          "offers/fundedelite",
+          "offers/global-prime",
+          "offers/hash-hedge",
+          "offers/kavout",
+          "offers/koinly",
+          "offers/legacy-funded-futures",
+          "offers/lux-trading-firm",
+          "offers/maven-trading",
+          "offers/moneta-funded",
+          "offers/mubite",
+          "offers/myfundedcapital",
+          "offers/novatrade",
+          "offers/ofp-funding",
+          "offers/onestopprop",
+          "offers/paid-to-trade",
+          "offers/papaya-funding",
+          "offers/pickmytrade",
+          "offers/pipster",
+          "offers/scanz",
+          "offers/takecap-ft",
+          "offers/tanto",
+          "offers/texaris",
+          "offers/the-concept-trading",
+          "offers/trademetria",
+          "offers/trader2b",
+          "offers/tradereview",
+          "offers/tradersconnect",
+          "offers/tradersyard",
+          "offers/tradersync",
+          "offers/tradesviz",
+          "offers/tradingview",
+          "offers/trendspider",
+          "offers/vanta-trading",
+          "offers/vproptrader",
+          "offers/wemastertrade",
+          "offers/wencrypto",
+          "offers/ylos-trading"
+        ]
+      }
+    ]
+  }
+}
